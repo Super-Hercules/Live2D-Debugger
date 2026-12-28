@@ -1,0 +1,7 @@
+# Tested Linux desktop environment (Python 3.12).
+PyQt6==6.12.2
+PyOpenGL==4.0.0
+Pillow==12.1.1
+numpy==2.2.6
+pygame-ce==2.5.9
+# Install the separately licensed native runtime yourself; see README.

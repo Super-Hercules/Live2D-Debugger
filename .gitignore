@@ -1,0 +1,27 @@
+# Local interpreter, models, and diagnostics
+.live2d-python
+.live2d-python.*
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+outputs/
+fixtures/
+reference/
+verify_fixture.py
+AGENTS.md
+TASK.md
+HOST-REVIEW.md
+.env
+.env.*
+*.moc3
+*.model3.json
+*.motion3.json
+*.exp3.json
+*.physics3.json
+*.cdi3.json
+*.psd
+*.so
+*.so.*
+*.whl
