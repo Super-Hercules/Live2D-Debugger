@@ -6,7 +6,7 @@
 
 > **AIGC disclosure / AI-generated project**
 >
-> This project was specified and directed by a human maintainer. Its source code and documentation were primarily generated and iterated by generative AI. Native rendering on Linux and automated tests have been performed; defects may remain. Feedback and contributions are welcome.
+> This project was specified and directed by a human maintainer. Its source code and documentation were primarily generated and iterated by Dot and GPT 6.3-Astra. Native rendering on Linux and automated tests have been performed; defects may remain. 
 
 Inspect exported Live2D models rather than authoring or modifying them. Reproduce issues with eyelids, mouth shapes, head angles, hair seams, and physics using actual runtime parameters, frame-by-frame playback, image comparisons, and parameter traces.
 
